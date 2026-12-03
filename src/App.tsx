@@ -9,6 +9,10 @@ import DataDisclosureModal from "./components/common/DataDisclosureModal";
 import MascotIntroToast from "./components/common/MascotIntroToast";
 import ScrollToTop from "./components/common/ScrollToTop";
 import PageLoading from "./components/common/PageLoading";
+import RouteTransition from "./components/common/RouteTransition";
+import BottomNav from "./components/layout/BottomNav";
+import MobileMenuSheet from "./components/layout/MobileMenuSheet";
+import ConnectionSnackbar from "./components/layout/ConnectionSnackbar";
 import { useScrollReveal } from "./hooks/useScrollReveal";
 import './App.css'
 
@@ -46,6 +50,7 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      <RouteTransition />
       <EmergencyBanner />
       <Header />
 
@@ -88,6 +93,10 @@ function App() {
 
       <Footer />
       <ChatFloat />
+      {/* Phones and tablets: app-style navigation, menu sheet and offline notice. */}
+      <BottomNav />
+      <MobileMenuSheet />
+      <ConnectionSnackbar />
       <DataDisclosureModal />
       <MascotIntroToast />
     </>

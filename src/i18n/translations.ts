@@ -63,6 +63,23 @@ export interface Translations {
     common: {
         quickContacts: string
     }
+    /** Phone and tablet app chrome: bottom navigation, menu sheet, offline notice, install. */
+    app: {
+        news: string
+        explore: string
+        menu: string
+        closeMenu: string
+        language: string
+        offline: string
+        backOnline: string
+        installApp: string
+        installDescription: string
+        iosInstallHint: string
+        installShort: string
+        appReady: string
+        iosSteps: string[]
+        gotIt: string
+    }
     nav: {
         home: string
         hotlines: string
@@ -317,6 +334,22 @@ export interface Translations {
 const en: Translations = {
     common: {
         quickContacts: "Quick Contacts",
+    },
+    app: {
+        news: "News",
+        explore: "Explore",
+        menu: "Menu",
+        closeMenu: "Close menu",
+        language: "Language",
+        offline: "You're offline. Showing saved pages.",
+        backOnline: "Back online",
+        installApp: "Install the app",
+        installDescription: "Add Better Pagbilao to your home screen. Hotlines work even without signal.",
+        iosInstallHint: "In Safari, tap Share, then Add to Home Screen.",
+        installShort: "Install app",
+        appReady: "App ready",
+        iosSteps: ["Open this site in Safari.", "Tap the Share button at the bottom of the screen.", "Scroll down and tap Add to Home Screen, then Add."],
+        gotIt: "Got it",
     },
     nav: {
         home: "Home",
@@ -766,6 +799,22 @@ const en: Translations = {
 const tl: Translations = {
     common: {
         quickContacts: "Mabilisang Kontak",
+    },
+    app: {
+        news: "Balita",
+        explore: "Tuklasin",
+        menu: "Menu",
+        closeMenu: "Isara ang menu",
+        language: "Wika",
+        offline: "Offline ka. Mga naka-save na pahina ang ipinapakita.",
+        backOnline: "Online ka na ulit",
+        installApp: "I-install ang app",
+        installDescription: "Idagdag ang Better Pagbilao sa home screen. Gumagana ang mga hotline kahit walang signal.",
+        iosInstallHint: "Sa Safari, pindutin ang Share, saka ang Add to Home Screen.",
+        installShort: "I-install",
+        appReady: "Handa na ang app",
+        iosSteps: ["Buksan ang site na ito sa Safari.", "Pindutin ang Share button sa ibaba ng screen.", "Mag-scroll pababa at pindutin ang Add to Home Screen, saka Add."],
+        gotIt: "Sige",
     },
     nav: {
         home: "Home",

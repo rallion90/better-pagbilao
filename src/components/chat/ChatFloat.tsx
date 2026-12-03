@@ -140,10 +140,10 @@ const ChatFloat = ({ onResolveMessage }: ChatFloatProps) => {
   }
 
   return (
-    <div className="fixed bottom-4 right-4 z-60 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-3 sm:bottom-6 sm:right-6">
+    <div className="fixed bottom-[calc(var(--bottom-nav-offset)+1rem)] right-4 z-60 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-3 sm:right-6 xl:bottom-6">
       {isOpen ? (
         <section
-          className="flex h-[min(42rem,calc(100vh-6rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft ring-1 ring-slate-900/5 sm:h-[min(44rem,calc(100vh-7rem))] sm:w-104"
+          className="flex h-[min(42rem,calc(100dvh-var(--bottom-nav-offset)-8rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft ring-1 ring-slate-900/5 sm:w-104 xl:h-[min(44rem,calc(100dvh-7rem))]"
           aria-label="Better Pagbilao chat assistant"
         >
           <div className="flag-ribbon h-1.5 w-full" />
