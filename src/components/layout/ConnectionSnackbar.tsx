@@ -32,7 +32,7 @@ const ConnectionSnackbar = () => {
     return (
         <div
             role="status"
-            className="snackbar fixed inset-x-3 bottom-[calc(var(--bottom-nav-offset)+0.75rem)] z-75 mx-auto flex max-w-md items-center gap-3 rounded-xl bg-bayan-ink px-4 py-3 text-sm font-semibold text-white shadow-2xl xl:bottom-6"
+            className="snackbar fixed inset-x-3 bottom-[calc(var(--bottom-nav-offset)+0.75rem)] z-75 mx-auto hidden max-w-md items-center gap-3 rounded-xl bg-[#2f3036] px-4 py-3.5 text-sm font-medium text-white shadow-2xl app:flex"
         >
             {online ? <Wifi className="h-4.5 w-4.5 shrink-0 text-emerald-300" aria-hidden="true" /> : <CloudOff className="h-4.5 w-4.5 shrink-0 text-bayan-gold" aria-hidden="true" />}
             <span>{online ? t.app.backOnline : t.app.offline}</span>

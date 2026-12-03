@@ -140,10 +140,10 @@ const ChatFloat = ({ onResolveMessage }: ChatFloatProps) => {
   }
 
   return (
-    <div className="fixed bottom-[calc(var(--bottom-nav-offset)+1rem)] right-4 z-60 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-3 sm:right-6 xl:bottom-6">
+    <div className="fixed bottom-[calc(var(--bottom-nav-offset)+1rem)] right-4 z-60 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-3 sm:right-6 sm:bottom-[calc(var(--bottom-nav-offset)+1.5rem)]">
       {isOpen ? (
         <section
-          className="flex h-[min(42rem,calc(100dvh-var(--bottom-nav-offset)-8rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft ring-1 ring-slate-900/5 sm:w-104 xl:h-[min(44rem,calc(100dvh-7rem))]"
+          className="flex h-[min(42rem,calc(100dvh-var(--bottom-nav-offset)-6rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft ring-1 ring-slate-900/5 sm:w-104 sm:h-[min(44rem,calc(100dvh-var(--bottom-nav-offset)-7rem))]"
           aria-label="Better Pagbilao chat assistant"
         >
           <div className="flag-ribbon h-1.5 w-full" />
@@ -287,7 +287,7 @@ const ChatFloat = ({ onResolveMessage }: ChatFloatProps) => {
 
       <button
         type="button"
-        className="group relative inline-flex min-h-14 items-center gap-3 rounded-full bg-bayan-blue px-4 pr-5 text-sm font-black text-white shadow-soft ring-1 ring-blue-300/40 transition hover:-translate-y-0.5 hover:bg-blue-700"
+        className="group relative inline-flex min-h-14 items-center gap-3 rounded-full bg-bayan-blue px-4 pr-5 text-sm font-black text-white shadow-soft ring-1 ring-blue-300/40 transition hover:-translate-y-0.5 hover:bg-blue-700 app:rounded-2xl app:shadow-[0_4px_12px_rgba(21,94,239,0.35)]"
         aria-label={isOpen ? t.chat.minimizeLabel : t.chat.openLabel}
         aria-expanded={isOpen}
         onClick={() => setIsOpen((currentValue) => !currentValue)}

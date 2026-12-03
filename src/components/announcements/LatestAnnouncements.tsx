@@ -16,7 +16,7 @@ const LatestAnnouncements = () => {
     const items = list?.announcements ?? []
 
     return (
-        <section id="announcements" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16">
+        <section id="announcements" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16 app:py-8!">
             <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                 <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
                     <div>

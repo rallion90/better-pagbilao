@@ -40,7 +40,7 @@ const PageBreadcrumb = ({ items }: { items: BreadcrumbItem[] }) => {
     }, [itemsKey])
 
     return (
-        <nav aria-label="Breadcrumb" className="text-sm font-semibold">
+        <nav aria-label="Breadcrumb" className="text-sm font-semibold app:hidden">
             <ol className="flex flex-wrap items-center gap-1.5">
                 {items.map((item, index) => {
                     const isLast = index === items.length - 1

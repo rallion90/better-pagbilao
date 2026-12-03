@@ -345,7 +345,7 @@ const CommunityReportingContent = () => {
             </PageBanner>
 
             {/* Report form + map */}
-            <section id="report" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16">
+            <section id="report" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-lg border border-bayan-red/25 bg-red-50 p-4 text-sm leading-6">
                         <Siren className="h-5 w-5 shrink-0 text-bayan-red" />
@@ -473,7 +473,7 @@ const CommunityReportingContent = () => {
             </section>
 
             {/* Browse */}
-            <section id="reports" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="reports" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="max-w-2xl">
                         <h2 className="text-2xl font-black sm:text-3xl">{copy.browse.heading}</h2>

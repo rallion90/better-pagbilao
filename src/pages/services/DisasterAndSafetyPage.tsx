@@ -109,7 +109,7 @@ const DisasterAndSafetyPage = () => {
                 description={copy.intro}
             />
 
-            <section className="bg-white py-14 sm:py-16">
+            <section className="bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     {loading && <p className="text-sm font-semibold text-slate-500">Loading disaster and safety services…</p>}
                     {error && (
@@ -156,7 +156,7 @@ const DisasterAndSafetyPage = () => {
             )}
 
             {disaster && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.officesLabel}</h2>
                         <div className="mt-5 grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
@@ -196,7 +196,7 @@ const DisasterAndSafetyPage = () => {
             )}
 
             {disaster && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.servicesLabel}</h2>
                         <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">{disaster.typicalServices.note}</p>
@@ -251,7 +251,7 @@ const DisasterAndSafetyPage = () => {
             )}
 
             {disaster && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <div className="grid gap-8 lg:grid-cols-2">
                             <div>

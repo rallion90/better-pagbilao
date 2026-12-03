@@ -90,7 +90,7 @@ const HomePage = () => {
 
             <LatestAnnouncements />
 
-            <section id="services" className="bg-white py-16 sm:py-20">
+            <section id="services" className="bg-white py-16 sm:py-20 app:py-9!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                         <div>
@@ -130,7 +130,7 @@ const HomePage = () => {
                 </div>
             </section>
 
-            <section className="bg-bayan-ink py-16 text-white sm:py-20">
+            <section className="bg-bayan-ink py-16 text-white sm:py-20 app:py-9!">
                 <div className="mx-auto grid max-w-[1600px] gap-10 px-4 sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:px-8">
                     <div>
                         <p className="text-sm font-black uppercase tracking-[0.18em] text-bayan-gold">{t.home.identity.eyebrow}</p>
@@ -152,7 +152,7 @@ const HomePage = () => {
                 </div>
             </section>
 
-            <section id="transparency" className="bg-bayan-mist py-16 sm:py-20">
+            <section id="transparency" className="bg-bayan-mist py-16 sm:py-20 app:py-9!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
                         <div>
@@ -184,7 +184,7 @@ const HomePage = () => {
                 </div>
             </section>
 
-            <section id="tourism" className="bg-white py-16 sm:py-20">
+            <section id="tourism" className="bg-white py-16 sm:py-20 app:py-9!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
                         <figure className="overflow-hidden rounded-lg shadow-soft">
@@ -225,7 +225,7 @@ const HomePage = () => {
                 </div>
             </section>
 
-            <section id="hotlines" className="bg-bayan-red py-16 text-white sm:py-20">
+            <section id="hotlines" className="bg-bayan-red py-16 text-white sm:py-20 app:py-9!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                         <div>
@@ -250,7 +250,7 @@ const HomePage = () => {
                 </div>
             </section>
 
-            <section id="history" className="bg-white py-16 sm:py-20">
+            <section id="history" className="bg-white py-16 sm:py-20 app:py-9!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
                         <div>

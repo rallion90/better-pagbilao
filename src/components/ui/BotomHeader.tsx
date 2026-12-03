@@ -1,4 +1,4 @@
-import { ChevronDown, MapPinned, PhoneCall } from "lucide-react"
+import { ChevronDown, MapPinned, Menu, PhoneCall, X } from "lucide-react"
 import type { ReactNode } from "react"
 import { useState } from "react"
 import { Link } from "react-router"
@@ -7,7 +7,7 @@ import { useIssueReporting } from "../../hooks/useIssueReporting"
 import { businessDirectoryCopy } from "../../i18n/businessDirectory"
 import { useLanguage } from "../../i18n/useLanguage"
 import { SECTION_ACCENTS } from "../../lib/sectionAccents"
-import { useNavMenus } from "../../hooks/useNavMenus"
+import { navMenuMeta } from "../../lib/navMenus"
 import InstallAppButton from "../common/InstallAppButton"
 
 type MenuLinkProps = {
@@ -35,14 +35,32 @@ const MenuLink = ({ href, className, onClick, children }: MenuLinkProps) => {
 
 const BottomHeader = () => {
     const [openMenu, setOpenMenu] = useState<string | null>(null)
+    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+    const [openMobileSection, setOpenMobileSection] = useState<string | null>(null)
     const { lang, setLang, t } = useLanguage()
     const { state: reportingState } = useIssueReporting()
     // Directory off, unreachable or still loading: no link to it.
     const { enabled: directoryOpen } = useBusinessDirectoryStatus()
     const directoryLabel = businessDirectoryCopy[lang].directory.breadcrumb
 
-    // Phones and tablets get the menu from the bottom navigation instead (components/layout/MobileMenuSheet).
-    const navMenus = useNavMenus()
+    const closeMobileMenu = () => {
+        setIsMobileMenuOpen(false)
+        setOpenMobileSection(null)
+    }
+
+    const navMenus = navMenuMeta.map((menu) => {
+        const text = t.nav.menus[menu.id]
+        return {
+            ...menu,
+            label: text.label,
+            description: text.description,
+            items: menu.items.map((item, index) => ({
+                ...item,
+                label: text.items[index].label,
+                description: text.items[index].description,
+            })),
+        }
+    })
 
     // Labels never wrap; type and spacing tighten below 2xl so the longer Tagalog labels still fit on one line on a laptop.
     const navItemClass = "inline-flex items-center whitespace-nowrap rounded-md px-2 py-2 text-[13px] 2xl:px-2.5 2xl:text-sm"
@@ -51,11 +69,11 @@ const BottomHeader = () => {
     return (
         <>
         <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-3 px-4 py-2 sm:gap-4 sm:px-6 2xl:px-8">
-            <Link to="/" className="flex min-w-0 shrink-0 items-center gap-4" aria-label="Better Pagbilao home">
+            <a href="/" className="flex min-w-0 shrink-0 items-center gap-4" aria-label="Better Pagbilao home">
                 <span className="flex h-11 shrink-0 items-center py-1 sm:h-14 xl:h-12 2xl:h-16">
                     <img src="/betterpagbilao_logo.svg" alt="Better Pagbilao" className="h-full w-auto object-contain drop-shadow-sm" />
                 </span>
-            </Link>
+            </a>
 
             <nav className="hidden items-center xl:flex 2xl:gap-1" aria-label="Main navigation" onMouseLeave={() => setOpenMenu(null)}>
                 <MenuLink className={navLinkClass} href="/">
@@ -150,16 +168,120 @@ const BottomHeader = () => {
                 {reportingState === "enabled" ? (
                     <MenuLink
                         href="/community/report"
-                        className="inline-flex min-h-10 items-center gap-2 rounded-full bg-bayan-blue px-3 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-blue-700 active:bg-blue-800 xl:rounded-md xl:px-4"
+                        className="inline-flex items-center gap-2 rounded-md bg-bayan-blue px-3 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-blue-700 xl:px-4"
                     >
-                        <MapPinned className="h-4 w-4" aria-hidden="true" />
+                        <MapPinned className="h-4 w-4" />
                         <span className="hidden sm:inline xl:hidden 2xl:inline">{t.nav.report}</span>
                     </MenuLink>
                 ) : null /* reporting off, unreachable or still loading: no report or track link */}
 
+                <button
+                    type="button"
+                    className="grid h-10 w-10 shrink-0 place-items-center rounded-md text-slate-700 transition hover:bg-slate-100 xl:hidden"
+                    aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+                    aria-expanded={isMobileMenuOpen}
+                    onClick={() => {
+                        setIsMobileMenuOpen((currentValue) => !currentValue)
+                        setOpenMobileSection(null)
+                    }}
+                >
+                    {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+                </button>
             </div>
         </div>
 
+        {isMobileMenuOpen ? (
+            <div className="max-h-[calc(100vh-5rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 sm:px-6 xl:hidden">
+                <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
+                    <MenuLink
+                        href="/"
+                        onClick={closeMobileMenu}
+                        className="rounded-md px-3 py-2.5 text-sm font-black text-slate-700 hover:bg-slate-100"
+                    >
+                        {t.nav.home}
+                    </MenuLink>
+
+                    {navMenus.map((menu) => {
+                        const isSectionOpen = openMobileSection === menu.id
+
+                        return (
+                            <div key={menu.id} className="border-t border-slate-100 first:border-t-0">
+                                <button
+                                    type="button"
+                                    className="flex w-full items-center justify-between rounded-md px-3 py-2.5 text-left text-sm font-black text-slate-700 hover:bg-slate-100"
+                                    aria-expanded={isSectionOpen}
+                                    onClick={() => setOpenMobileSection(isSectionOpen ? null : menu.id)}
+                                >
+                                    {menu.label}
+                                    <ChevronDown className={`h-4 w-4 shrink-0 transition ${isSectionOpen ? "rotate-180" : ""}`} />
+                                </button>
+
+                                {isSectionOpen ? (
+                                    <div className="grid gap-1 py-1 pl-2">
+                                        {menu.items.map(({ label, href, description, Icon, color }) => (
+                                            <MenuLink
+                                                key={label}
+                                                href={href}
+                                                onClick={closeMobileMenu}
+                                                className="grid grid-cols-[auto_1fr] items-center gap-3 rounded-md p-2.5 text-left transition hover:bg-slate-50"
+                                            >
+                                                <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-md ${color}`}>
+                                                    <Icon className="h-4 w-4" />
+                                                </span>
+                                                <span className="min-w-0">
+                                                    <span className="block text-sm font-bold text-bayan-ink">{label}</span>
+                                                    <span className="block truncate text-xs font-semibold text-slate-500">{description}</span>
+                                                </span>
+                                            </MenuLink>
+                                        ))}
+                                    </div>
+                                ) : null}
+                            </div>
+                        )
+                    })}
+
+                    {directoryOpen ? (
+                        <MenuLink
+                            href="/community/businesses"
+                            onClick={closeMobileMenu}
+                            className="border-t border-slate-100 px-3 py-2.5 text-sm font-black text-slate-700 hover:bg-slate-100"
+                        >
+                            {directoryLabel}
+                        </MenuLink>
+                    ) : null}
+                    <MenuLink
+                        href="/hotlines"
+                        onClick={closeMobileMenu}
+                        className="flex items-center gap-2 border-t border-slate-100 px-3 py-2.5 text-sm font-black text-bayan-red hover:bg-red-50"
+                    >
+                        <PhoneCall className="h-4 w-4" />
+                        {t.nav.hotlines}
+                    </MenuLink>
+                </nav>
+
+                <div className="mt-3 flex items-center gap-2 border-t border-slate-100 pt-4">
+                    <span className="text-xs font-black uppercase tracking-[0.14em] text-slate-500">Language</span>
+                    <div className="inline-flex rounded-md border border-slate-200 bg-slate-50 p-1">
+                        <button
+                            type="button"
+                            aria-pressed={lang === "en"}
+                            onClick={() => setLang("en")}
+                            className={`rounded px-3 py-1.5 text-xs font-black transition ${lang === "en" ? "bg-bayan-blue text-white shadow-sm" : "text-slate-600 hover:text-bayan-ink"}`}
+                        >
+                            English
+                        </button>
+                        <button
+                            type="button"
+                            aria-pressed={lang === "tl"}
+                            onClick={() => setLang("tl")}
+                            className={`rounded px-3 py-1.5 text-xs font-black transition ${lang === "tl" ? "bg-bayan-blue text-white shadow-sm" : "text-slate-600 hover:text-bayan-ink"}`}
+                        >
+                            Tagalog
+                        </button>
+                    </div>
+                </div>
+            </div>
+        ) : null}
         </>
     )
 }

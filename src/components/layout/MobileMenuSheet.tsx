@@ -174,6 +174,12 @@ const MobileMenuSheet = () => {
                             </div>
                         </section>
                     ))}
+
+                    {/* The app has no website footer; its credits live here. */}
+                    <div className="mx-3 mt-6 border-t border-slate-100 pt-4 text-xs leading-5 font-medium text-slate-500">
+                        <p>{t.footer.copyright}</p>
+                        <p className="mt-1">{t.footer.version}</p>
+                    </div>
                 </div>
             </div>
         </div>

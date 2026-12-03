@@ -13,7 +13,7 @@ const PageLoading = () => {
         <div role="status" aria-live="polite" className="min-h-[80vh] bg-bayan-mist">
             <span className="sr-only">{t.mascots.loading}</span>
 
-            <div aria-hidden className="bg-bayan-ink py-14 sm:py-16">
+            <div aria-hidden className="bg-bayan-ink py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="h-3 w-40 rounded-md bg-white/10 motion-safe:animate-pulse" />
                     <div className="mt-7 h-3 w-32 rounded-md bg-white/15 motion-safe:animate-pulse" />

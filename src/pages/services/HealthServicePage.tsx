@@ -79,7 +79,7 @@ const HealthServicePage = () => {
                 description={copy.intro}
             />
 
-            <section className="bg-white py-14 sm:py-16">
+            <section className="bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     {loading && <p className="text-sm font-semibold text-slate-500">Loading health services…</p>}
                     {error && (
@@ -176,7 +176,7 @@ const HealthServicePage = () => {
             </section>
 
             {health && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
                             <div>

@@ -125,7 +125,7 @@ const TouristDestinationDetailPage = () => {
                 </div>
             </PageBanner>
 
-            <section className="bg-white py-14 sm:py-16">
+            <section className="bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-start">
                         <div className="space-y-10">
@@ -258,7 +258,7 @@ const TouristDestinationDetailPage = () => {
             </section>
 
             {related.length > 0 && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-2xl font-black sm:text-3xl">{copy.detail.relatedHeading}</h2>
                         <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

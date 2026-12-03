@@ -448,7 +448,7 @@ const AddBusinessPage = () => {
                 description={page.intro}
             />
 
-            <section className="bg-bayan-mist py-14 sm:py-16">
+            <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
                         {submitted ? (

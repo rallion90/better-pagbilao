@@ -128,7 +128,7 @@ const HomeHero = () => {
     const advisoryCount = advisories.list && !advisories.error ? advisories.list.announcements.length : null
 
     return (
-        <section className="relative isolate overflow-hidden bg-bayan-ink">
+        <section className="relative isolate overflow-hidden bg-bayan-ink app:mx-3 app:mt-2 app:rounded-[1.75rem]">
             {/* Photo: full bleed on mobile, right ~64% on desktop */}
             <img
                 src={PHOTO.src}
@@ -156,7 +156,7 @@ const HomeHero = () => {
                 className="absolute inset-0 -z-10 hidden bg-[linear-gradient(180deg,rgba(23,32,51,0.5)_0%,rgba(23,32,51,0)_28%,rgba(23,32,51,0)_62%,rgba(23,32,51,0.65)_100%)] md:block"
             />
 
-            <div className="relative mx-auto max-w-[1600px] px-4 pb-28 pt-10 sm:px-6 md:pb-[120px] md:pt-14 lg:px-8">
+            <div className="relative mx-auto max-w-[1600px] px-4 pb-28 pt-10 sm:px-6 md:pb-[120px] md:pt-14 lg:px-8 app:pt-5! app:pb-24!">
                 <TodayCard weather={weather} advisoryCount={advisoryCount} />
 
                 <div className="flex min-h-0 max-w-2xl flex-col items-start text-white md:min-h-[460px] md:max-w-[min(42rem,calc(100%-252px))] xl:max-w-[36rem] md:justify-center">
@@ -185,11 +185,11 @@ const HomeHero = () => {
                         </span>
                     </div>
 
-                    <p className="mt-6 text-sm font-bold text-bayan-gold md:text-base">{t.hero.greeting}</p>
+                    <p className="mt-6 text-sm font-bold text-bayan-gold md:text-base app:mt-4!">{t.hero.greeting}</p>
 
-                    <h1 className="mt-2 text-[40px] font-extrabold leading-[1.03] tracking-[-0.02em] md:text-[60px]">{t.hero.title}</h1>
+                    <h1 className="mt-2 text-[40px] font-extrabold leading-[1.03] tracking-[-0.02em] md:text-[60px] app:text-[30px]! app:leading-tight!">{t.hero.title}</h1>
 
-                    <p className="mt-4 max-w-xl text-[17px] leading-7 text-slate-300">{t.hero.description}</p>
+                    <p className="mt-4 max-w-xl text-[17px] leading-7 text-slate-300 app:mt-2! app:text-[15px]! app:leading-6!">{t.hero.description}</p>
 
                     <HeroSearch />
 

@@ -88,14 +88,14 @@ const GatewayLocationPage = () => {
             />
 
             {loading && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <p className="text-sm font-semibold text-slate-500">Loading gateway location details…</p>
                     </div>
                 </section>
             )}
             {error && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <p className="rounded-lg border border-bayan-red/30 bg-red-50 p-4 text-sm font-semibold text-bayan-red">
                             Could not load gateway location details right now. Please try again later.
@@ -105,7 +105,7 @@ const GatewayLocationPage = () => {
             )}
 
             {places && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.quickFactsLabel}</h2>
                         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -142,7 +142,7 @@ const GatewayLocationPage = () => {
             )}
 
             {places && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.borderingPlacesLabel}</h2>
                         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -159,7 +159,7 @@ const GatewayLocationPage = () => {
             )}
 
             {places && siteData && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.gettingThereLabel}</h2>
                         <div className="mt-5 grid gap-8 lg:grid-cols-2 lg:items-start">
@@ -213,7 +213,7 @@ const GatewayLocationPage = () => {
             )}
 
             {places && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.nearbyPlacesLabel}</h2>
                         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -233,7 +233,7 @@ const GatewayLocationPage = () => {
             )}
 
             {(grandeIsland || protectedLandscape) && (
-                <section className="bg-bayan-mist py-14 sm:py-16">
+                <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.tourismTeaserLabel}</h2>
                         <div className="mt-5 grid gap-6 lg:grid-cols-2">

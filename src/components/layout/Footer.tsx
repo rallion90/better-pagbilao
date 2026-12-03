@@ -49,7 +49,7 @@ const Footer = () => {
     ]
 
     return (
-        <footer className="bg-[#111111] text-white">
+        <footer className="bg-[#111111] text-white app:hidden">
             <div className="mx-auto max-w-[1600px] px-6 py-16 sm:px-8 lg:px-12 lg:py-24">
                 <div className="grid gap-y-14 gap-x-10 lg:grid-cols-[1.2fr_0.8fr_0.9fr_1.3fr] lg:gap-x-16 xl:gap-x-24">
                     <div>

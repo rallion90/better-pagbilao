@@ -61,7 +61,7 @@ const RelatedBusinesses = ({ business, categoryLabel }: { business: Business; ca
     if (related.length === 0) return null
 
     return (
-        <section className="bg-bayan-mist py-14 sm:py-16">
+        <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
             <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                 <h2 className="text-2xl font-black sm:text-3xl">{categoryLabel ? copy.relatedHeading(categoryLabel) : copy.relatedFallbackHeading}</h2>
                 <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -225,7 +225,7 @@ const BusinessDetailPage = () => {
                 </div>
             </PageBanner>
 
-            <section className="bg-white py-14 sm:py-16">
+            <section className="bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-start">
                         <div>

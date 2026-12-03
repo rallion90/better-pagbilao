@@ -62,7 +62,7 @@ const ProcurementPage = () => {
                 description={copy.intro}
             />
 
-            <section className="bg-white py-14 sm:py-16">
+            <section className="bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     {loading && <p className="text-sm font-semibold text-slate-500">Loading…</p>}
                     {error && (

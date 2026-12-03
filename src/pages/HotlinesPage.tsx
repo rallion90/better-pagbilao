@@ -135,14 +135,14 @@ const HotlinesPage = () => {
             />
 
             {emergencyLoading && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <p className="text-sm font-semibold text-slate-500">Loading hotlines…</p>
                     </div>
                 </section>
             )}
             {emergencyError && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <p className="rounded-lg border border-bayan-red/30 bg-red-50 p-4 text-sm font-semibold text-bayan-red">
                             Could not load hotlines right now. Please try again later.
@@ -175,7 +175,7 @@ const HotlinesPage = () => {
             )}
 
             {emergency && (
-                <section className="bg-white py-14 sm:py-16">
+                <section className="bg-white py-14 sm:py-16 app:py-8!">
                     <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.municipalContactLabel}</h2>
                         <article className="mt-4 flex flex-col gap-4 rounded-lg border border-slate-200 bg-bayan-mist p-6 sm:max-w-xl sm:flex-row sm:items-start">
@@ -201,7 +201,7 @@ const HotlinesPage = () => {
                 </section>
             )}
 
-            <section className="bg-bayan-mist py-14 sm:py-16">
+            <section className="bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <h2 className="text-sm font-black uppercase tracking-[0.16em] text-slate-500">{copy.moreNumbersLabel}</h2>
                     <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -11,6 +11,8 @@ import ScrollToTop from "./components/common/ScrollToTop";
 import PageLoading from "./components/common/PageLoading";
 import RouteTransition from "./components/common/RouteTransition";
 import BottomNav from "./components/layout/BottomNav";
+import AppTopBar from "./components/app/AppTopBar";
+import AppGestures from "./components/app/AppGestures";
 import MobileMenuSheet from "./components/layout/MobileMenuSheet";
 import ConnectionSnackbar from "./components/layout/ConnectionSnackbar";
 import { useScrollReveal } from "./hooks/useScrollReveal";
@@ -53,6 +55,8 @@ function App() {
       <RouteTransition />
       <EmergencyBanner />
       <Header />
+      {/* Installed app on a phone or tablet only: Android-style top bar, tabs, menu sheet and touches. */}
+      <AppTopBar />
 
       <main id="home">
         <Suspense fallback={<PageLoading />}>
@@ -93,10 +97,10 @@ function App() {
 
       <Footer />
       <ChatFloat />
-      {/* Phones and tablets: app-style navigation, menu sheet and offline notice. */}
       <BottomNav />
       <MobileMenuSheet />
       <ConnectionSnackbar />
+      <AppGestures />
       <DataDisclosureModal />
       <MascotIntroToast />
     </>

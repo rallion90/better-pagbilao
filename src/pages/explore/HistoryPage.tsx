@@ -119,7 +119,7 @@ const HistoryPage = () => {
             </PageBanner>
 
             {/* How to read + beginnings */}
-            <section id="beginnings" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16">
+            <section id="beginnings" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="rounded-lg border border-slate-200 bg-white p-5 sm:p-6">
                         <h2 className="text-sm font-black uppercase tracking-[0.14em] text-slate-500">{copy.howToRead.heading}</h2>
@@ -158,7 +158,7 @@ const HistoryPage = () => {
             </section>
 
             {/* Timeline */}
-            <section id="timeline" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="timeline" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <SectionHeading eyebrow={copy.sections.timeline}>{copy.timeline.heading}</SectionHeading>
                     <p className="mt-3 max-w-3xl text-base leading-8 text-slate-600">{copy.timeline.intro}</p>
@@ -262,7 +262,7 @@ const HistoryPage = () => {
             </section>
 
             {/* 1941 */}
-            <section id="war" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="war" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto grid max-w-[1600px] gap-10 px-4 sm:px-6 lg:grid-cols-[1.4fr_1fr] lg:px-8">
                     <div>
                         <SectionHeading eyebrow={copy.sections.war}>{copy.war.heading}</SectionHeading>
@@ -284,7 +284,7 @@ const HistoryPage = () => {
             </section>
 
             {/* Growth */}
-            <section id="growth" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16">
+            <section id="growth" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <SectionHeading eyebrow={copy.sections.growth}>{copy.growth.heading}</SectionHeading>
                     <p className="mt-3 text-base leading-8 text-slate-600">{copy.growth.intro}</p>
@@ -310,7 +310,7 @@ const HistoryPage = () => {
             </section>
 
             {/* Mayors */}
-            <section id="mayors" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="mayors" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <SectionHeading eyebrow={copy.sections.mayors}>{copy.mayors.heading}</SectionHeading>
                     <p className="mt-3 max-w-3xl text-base leading-8 text-slate-600">{copy.mayors.intro}</p>
@@ -320,7 +320,7 @@ const HistoryPage = () => {
             </section>
 
             {/* Traditions */}
-            <section id="traditions" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16">
+            <section id="traditions" className="scroll-mt-32 bg-bayan-mist py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <SectionHeading eyebrow={copy.sections.traditions}>{copy.traditions.heading}</SectionHeading>
                     <p className="mt-3 text-base leading-8 text-slate-600">{copy.traditions.intro}</p>
@@ -379,7 +379,7 @@ const HistoryPage = () => {
             </section>
 
             {/* Sources */}
-            <section id="sources" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="sources" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <SectionHeading eyebrow={copy.sections.sources}>{copy.sources.heading}</SectionHeading>
                     <p className="mt-3 max-w-3xl text-base leading-8 text-slate-600">{copy.sources.intro}</p>

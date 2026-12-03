@@ -49,7 +49,12 @@ const PageBanner = ({
     const large = size === "large"
 
     return (
-        <section className={`relative isolate overflow-hidden bg-bayan-ink text-white ${compact ? "py-6" : "py-14 sm:py-16"}`}>
+        <section
+            className={`relative isolate overflow-hidden bg-bayan-ink text-white ${compact ? "py-6" : "py-14 sm:py-16 app:pt-5! app:pb-7!"} ${
+                // In the app a breadcrumb-only strip would be empty: the top app bar has the back arrow and title.
+                compact && !title && !description && !children ? "app:hidden" : ""
+            } app:mx-3 app:mt-2 app:rounded-[1.75rem]`}
+        >
             {photo && (
                 <>
                     <img
@@ -94,7 +99,7 @@ const PageBanner = ({
                 <PageBreadcrumb items={breadcrumbs} />
 
                 {eyebrow && (
-                    <p className={`${large ? "mt-8" : "mt-6"} flex items-center gap-3 text-sm font-black uppercase tracking-[0.18em] ${accent.onDark}`}>
+                    <p className={`${large ? "mt-8" : "mt-6"} flex items-center gap-3 text-sm font-black uppercase tracking-[0.18em] app:mt-0! app:text-xs ${accent.onDark}`}>
                         <span aria-hidden className="h-1 w-6 rounded-full bg-current" />
                         {eyebrow}
                     </p>
@@ -103,14 +108,14 @@ const PageBanner = ({
                     <h1
                         className={
                             large
-                                ? "mt-3 max-w-4xl text-3xl font-black tracking-normal sm:text-4xl lg:text-5xl lg:leading-[1.1]"
-                                : "mt-3 text-3xl font-black tracking-normal sm:text-4xl"
+                                ? "mt-3 max-w-4xl text-3xl font-black tracking-normal sm:text-4xl lg:text-5xl lg:leading-[1.1] app:mt-2! app:text-[26px]! app:leading-tight!"
+                                : "mt-3 text-3xl font-black tracking-normal sm:text-4xl app:mt-2! app:text-[26px]! app:leading-tight!"
                         }
                     >
                         {title}
                     </h1>
                 )}
-                {description && <p className="mt-4 max-w-3xl text-base leading-8 text-white/76">{description}</p>}
+                {description && <p className="mt-4 max-w-3xl text-base leading-8 text-white/76 app:mt-2! app:text-sm! app:leading-6!">{description}</p>}
 
                 {children}
             </div>

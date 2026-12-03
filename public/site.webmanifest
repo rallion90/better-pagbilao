@@ -8,7 +8,7 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "background_color": "#ffffff",
-  "theme_color": "#172033",
+  "theme_color": "#ffffff",
   "lang": "en-PH",
   "dir": "ltr",
   "categories": ["government", "news", "travel"],

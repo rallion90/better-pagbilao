@@ -28,7 +28,7 @@ const InstallAppButton = () => {
                 type="button"
                 onClick={onClick}
                 title={t.app.installDescription}
-                className="tap-target group relative inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-blue-200 bg-blue-50 py-1.5 pr-3.5 pl-1.5 text-sm font-bold text-bayan-blue transition hover:bg-blue-100 active:bg-blue-200 xl:rounded-md xl:pr-3"
+                className="tap-target group relative inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-blue-200 bg-blue-50 py-1.5 pr-3.5 pl-1.5 max-[24rem]:pr-1.5 text-sm font-bold text-bayan-blue transition hover:bg-blue-100 active:bg-blue-200 xl:rounded-md xl:pr-3"
             >
                 <span className="relative grid h-7 w-7 place-items-center rounded-full bg-bayan-blue text-white xl:rounded">
                     <Download className="h-4 w-4" aria-hidden="true" />
@@ -40,7 +40,7 @@ const InstallAppButton = () => {
                 </span>
                 <span className="flex flex-col items-start leading-tight">
                     <span className="hidden text-[10px] font-black tracking-[0.12em] text-bayan-green uppercase sm:block">{t.app.appReady}</span>
-                    <span>{t.app.installShort}</span>
+                    <span className="max-[24rem]:sr-only">{t.app.installShort}</span>
                 </span>
             </button>
 

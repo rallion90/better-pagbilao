@@ -248,7 +248,7 @@ const BusinessDirectoryPage = () => {
             </PageBanner>
 
             {/* Directory */}
-            <section id="businesses" className="scroll-mt-32 bg-white py-14 sm:py-16">
+            <section id="businesses" className="scroll-mt-32 bg-white py-14 sm:py-16 app:py-8!">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
                     <div className="max-w-2xl">
                         <h2 className="text-2xl font-black sm:text-3xl">{page.listHeading}</h2>

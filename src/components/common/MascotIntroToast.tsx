@@ -81,7 +81,7 @@ const MascotIntroToast = () => {
     return (
         <section
             aria-labelledby="mascot-intro-title"
-            className="fixed bottom-[calc(var(--bottom-nav-offset)+6rem)] right-4 z-60 w-[min(22rem,calc(100vw-2rem))] rounded-xl bg-white p-4 shadow-soft ring-1 ring-slate-900/10 sm:right-6 xl:bottom-28"
+            className="fixed bottom-[calc(var(--bottom-nav-offset)+6rem)] right-4 z-60 w-[min(22rem,calc(100vw-2rem))] rounded-xl bg-white p-4 shadow-soft ring-1 ring-slate-900/10 sm:right-6 sm:bottom-[calc(var(--bottom-nav-offset)+7rem)]"
         >
             <div className="flex items-start gap-3">
                 <span aria-hidden className="flex shrink-0 items-center -space-x-2">
